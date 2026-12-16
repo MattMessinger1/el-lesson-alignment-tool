@@ -11,7 +11,7 @@
     "import:cde-eld": "tsx scripts/import-cde-eld.ts"
   },
   "dependencies": {
-    "braintrust": "^3.8.0",
+    "braintrust": "^3.44.0",
     "mammoth": "^1.12.0",
     "next": "latest",
     "openai": "^6.34.0",
